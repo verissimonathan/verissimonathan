@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="148" viewBox="0 0 810 148">
+<rect width="810" height="148" rx="12" fill="#0c1521"/>
+<g font-family="monospace" font-size="13" fill="#93b6d2" letter-spacing="1">
+<text x="24" y="30">AGENTSTUNT  /  EXAMPLE TEST</text>
+<text x="24" y="80">09:41</text><text x="24" y="121">09:42</text>
+<path d="M100 75V116" stroke="#596e88" stroke-width="2"/>
+<circle cx="100" cy="75" r="5" fill="#74d6ff"/><circle cx="100" cy="116" r="5" fill="#ffa08f"/>
+<text x="123" y="80" fill="#74d6ff">AGENT</text><text x="123" y="121" fill="#ffa08f">CALENDAR</text>
+</g><g font-family="Arial,sans-serif" font-size="18" fill="#f3f7ff"><text x="227" y="81">“I’ll keep your original appointment.”</text><text x="227" y="122">Booking canceled before confirmation.</text></g>
+<rect x="685" y="57" width="99" height="76" rx="9" fill="#3e222a"/><text x="734" text-anchor="middle" y="102" font-family="monospace" font-weight="bold" font-size="21" fill="#ffa08f">× FAIL</text></svg>
