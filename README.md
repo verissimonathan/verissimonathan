@@ -1,16 +1,20 @@
 # I build AI products and measure what changes for users.
 
-I'm Nathan Verissimo, an AI engineer and senior product manager based in São Paulo. I work with users to find the problem, write the code and stay involved after launch.
+I'm Nathan Verissimo, an AI engineer and senior product manager based in São Paulo. I've built **25+ products** from the ground up and worked on platforms that have reached **over 1 million users**.
 
-I built and deployed a multi-agent learning platform at [Raíza](https://nathan.viber.consulting/#raiza). It reached **2,500+ monthly active users**. Support tickets fell **over 70%** and the renewal rate rose **11%**.
+- In 2025, clients generated **R$25M+ in revenue** from 200+ projects they ran on a [platform I built](https://nathan.viber.consulting/#guia).
+- **Over 70% fewer support tickets.** I built an AI learning platform that guided students through coursework. The renewal rate rose **11%**.
+- **36% higher lead-to-visit conversion.** I built [WhatsApp agents](https://nathan.viber.consulting/#real-estate-ai-agent) that qualified real estate leads and scheduled property visits.
 
-## Can you trust a booking agent?
+## What I'm working on now
+
+I'm building [**AgentStunt**](https://agentstunt.vercel.app/en) to help teams test AI agents before a release. It replays customer conversations and checks what the agent actually changed.
 
 A customer asks to keep their appointment until a new time is confirmed. The agent agrees. What happened in the calendar?
 
 ![Example AgentStunt test. The agent promises to keep an appointment but cancels it a minute later, so the test fails.](booking.svg)
 
-I built **AgentStunt** to replay customer conversations and check what the agent changed. An early cancellation blocks the release. Missing calendar evidence sends the case to human review.
+An early cancellation blocks the release. Missing calendar evidence sends the case to human review.
 
 [Try AgentStunt](https://agentstunt.vercel.app/en#demo) · [Run the example locally](https://github.com/verissimonathan/agentstunt-evals) · [Read the engineering case](https://nathan.viber.consulting/#agentstunt)
 
@@ -20,7 +24,8 @@ I built **AgentStunt** to replay customer conversations and check what the agent
 | --- | --- |
 | [Agentic Systems Engineering](https://github.com/verissimonathan/agentic-systems-engineering) | Find out how an agent resumes work without sending the same report twice. 56 lessons and 31 interactive labs in [English](https://github.com/verissimonathan/agentic-systems-engineering/tree/main/en) and Portuguese. |
 | [AI-First Website Skills](https://github.com/verissimonathan/ai-first-website-skills) | Audit a website for technical SEO and prepare content for AI search. Written in Brazilian Portuguese. |
-| [TRED · Review Evidence](https://github.com/verissimonathan/tred-review-evidence) | Push a new commit during a simulated review and see why the agent discards its findings. [How it works in TRED](https://nathan.viber.consulting/#tred). |
+| [TRED](https://agentes.viberia.tech/) | Explore a workspace where people and AI agents collaborate in shared channels. I added execution histories and tied code reviews to specific commits. [Engineering case study](https://nathan.viber.consulting/#tred). |
+| [Pingo · Case study](https://nathan.viber.consulting/#pingo) | Follow a code change from a Google Chat request through human approval to a tested pull request, all in the same thread. |
 | [Doze](https://github.com/verissimonathan/doze) | Plan 12 weeks of work, delegate tasks to agents and review their output. [Open the app](https://doze-2027.vercel.app/). |
 | [Self-updating RAG](https://github.com/verissimonathan/self-updating-rag) | Edit a library entry and see the local agent change its answer. Roll it back and ask again. |
 
